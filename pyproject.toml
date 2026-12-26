@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zcash-lightwalletd-mcp"
+version = "1.0.0"
+description = "Strict read-only privacy MCP server for Zcash (ZIP-321 URIs, ZIP-316/Sapling/Transparent address validation, and lightwalletd telemetry)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["zcash", "mcp", "privacy", "zip-321", "zip-316", "lightwalletd", "bech32m"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+zcash-lightwalletd-mcp = "zcash_lightwalletd_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
